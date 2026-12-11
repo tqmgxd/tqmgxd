@@ -42,8 +42,8 @@ motto:    ich mache zufällige sachen lol
 ### stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tqmgxd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tqmgxd&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tqmgxd&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tqmgxd&theme=tokyonight" />
 </p>
 
 <p align="center">
