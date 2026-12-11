@@ -16,7 +16,7 @@
 
 ```console
 $ whoami
-tqmg — developer
+tqmg
 
 $ cat interests.txt
 game modding · automation · C++
