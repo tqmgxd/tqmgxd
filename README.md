@@ -39,17 +39,6 @@ motto:    ich mache zufällige sachen lol
   <img src="https://img.shields.io/badge/Linux-1a1b27?style=flat-square&logo=linux&logoColor=7aa2f7" />
 </p>
 
-### stats
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tqmgxd&theme=tokyonight" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tqmgxd&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tqmgxd&theme=tokyonight&hide_border=true" />
-</p>
-
 ### contact
 
 <p>
