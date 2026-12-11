@@ -14,12 +14,15 @@
 
 ### about
 
-```yaml
-name:     tqmg
-focus:    [game modding, automation, C++]
-building: a Fabric client for Minecraft 1.21
-likes:    clean code, minimalist UI, fast tools
-motto:    ich mache zufällige sachen lol
+```console
+$ whoami
+tqmg — developer
+
+$ cat interests.txt
+game modding · automation · C++
+
+$ cat principles.txt
+clean code · minimalist aesthetics
 ```
 
 ### stack
